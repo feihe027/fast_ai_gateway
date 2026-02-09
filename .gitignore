@@ -1,0 +1,17 @@
+backend/app/__pycache__/schemas.cpython-313.pyc
+
+# Cache
+cache/
+.cache/
+
+# Frontend
+node_modules/
+dist/
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+*.pyc
